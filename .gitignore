@@ -1,0 +1,15 @@
+# Local SQLite database & WAL files (do not commit personal/local test DBs)
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Environment secrets
+.env
+.env.*
+
+# Dependencies & logs
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

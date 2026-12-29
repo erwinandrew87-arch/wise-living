@@ -1,0 +1,12 @@
+{
+  "name": "wise-living-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Wise Living v2 — Platform Pemetaan Potensi, Asesmen Psikologis, dan Pendampingan Pertumbuhan Diri",
+  "scripts": {
+    "dev": "node --no-warnings src/server.js",
+    "public": "node --no-warnings scripts/public-preview.mjs",
+    "test": "node --no-warnings --test tests/system.test.mjs"
+  }
+}
